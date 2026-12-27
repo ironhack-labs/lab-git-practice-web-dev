@@ -1,5 +1,5 @@
 Please introduce yourself!
 
-- Your name:
-- Why you are interested in Web Development:
-- One fun fact about yourself or a goal for this course:
+- Your name: Bhavya
+- Why you are interested in Web Development: I am interested in Web Development because I enjoy learning how websites and applications are built. I want to develop the skills to create useful, creative, and user-friendly web applications.
+- One fun fact about yourself or a goal for this course: My goal is to become a confident web developer and build real-world projects. I enjoy learning new things and challenging myself.
