@@ -1,5 +1,5 @@
 Please introduce yourself!
 
-- Your name:
-- Why you are interested in Web Development:
-- One fun fact about yourself or a goal for this course:
+- Your name: Dani Evs
+- Why you are interested in Web Development: Because I want to build high quality interactive experiences.
+- One fun fact about yourself or a goal for this course: My goal is to combine my design and motion skills to build cool projects.
